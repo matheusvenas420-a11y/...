@@ -1,0 +1,354 @@
+[
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_checkbox_square_off.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_checkbox_square_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "com.example.financas.app-debug-50:/layout_activity_adicionar_gasto.xml.flat",
+        "source": "com.example.financas.app-main-52:/layout/activity_adicionar_gasto.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_tab_active.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_tab_active.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_more.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_trending_down.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_trending_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_item_gasto_categoria.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\item_gasto_categoria.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_strength_good.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_strength_good.xml"
+    },
+    {
+        "merged": "com.example.financas.app-debug-50:/layout_activity_gastos_categoria.xml.flat",
+        "source": "com.example.financas.app-main-52:/layout/activity_gastos_categoria.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_wallet.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_wallet.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_icon_categoria.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_icon_categoria.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_input_verified.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_input_verified.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_sparkles.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_sparkles.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_dot_gray.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_dot_gray.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_bar_green_full.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_bar_green_full.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_avatar_blue.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_avatar_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.financas.app-debug-50:/layout_activity_principal.xml.flat",
+        "source": "com.example.financas.app-main-52:/layout/activity_principal.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_badge_green_light.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_badge_green_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_input_focused.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_input_focused.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_food.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_food.xml"
+    },
+    {
+        "merged": "com.example.financas.app-debug-50:/layout_item_categoria.xml.flat",
+        "source": "com.example.financas.app-main-52:/layout/item_categoria.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_tab_container.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_tab_container.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_logo_rounded.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_logo_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_heart.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_checkbox_circle_off.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_checkbox_circle_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_item_categoria.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\item_categoria.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_avatar_placeholder.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_avatar_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_recuperar_senha.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_recuperar_senha.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_selector_checkbox_circle.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\selector_checkbox_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_avatar_green.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_avatar_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_badge.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_cadastrar.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_cadastrar.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_progress_fill.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_progress_fill.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_button_green_dark.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_button_green_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_leisure.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_leisure.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_checkbox_square_on.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_checkbox_square_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_eye_off.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_eye_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_transport.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_transport.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_shopping.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_shopping.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_strength_inactive.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_strength_inactive.xml"
+    },
+    {
+        "merged": "com.example.financas.app-debug-50:/layout_item_gasto_categoria.xml.flat",
+        "source": "com.example.financas.app-main-52:/layout/item_gasto_categoria.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_strength_ok.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_strength_ok.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_check_white.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_check_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_button_green.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_button_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_eye.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_eye.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_key.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_key.xml"
+    },
+    {
+        "merged": "com.example.financas.app-debug-50:/layout_activity_adicionar_salario.xml.flat",
+        "source": "com.example.financas.app-main-52:/layout/activity_adicionar_salario.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_checkbox_circle_on.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_checkbox_circle_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.financas.app-debug-50:/layout_activity_recuperar_senha.xml.flat",
+        "source": "com.example.financas.app-main-52:/layout/activity_recuperar_senha.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_progress_track.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_progress_track.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_circle_green.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_circle_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_selector_checkbox_square.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\selector_checkbox_square.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_person_search.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_person_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_strength_weak.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_strength_weak.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_gastos_categoria.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_gastos_categoria.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_dot_green.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_dot_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_adicionar_salario.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_adicionar_salario.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_principal.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_principal.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\layout_activity_adicionar_gasto.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\layout\\activity_adicionar_gasto.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_button_outline_green.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_button_outline_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-debug-50:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\MatTz\\.gradle\\daemon\\8.13\\com.example.financas.app-main-52:\\drawable\\bg_input.xml"
+    }
+]

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">527178285210</string>
+    <string name="google_api_key" translatable="false">AIzaSyBLNmj8Tnu00tu-gkNaV-EOW8FVl5geR0A</string>
+    <string name="google_app_id" translatable="false">1:527178285210:android:217b8b5911fb0a68889f23</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBLNmj8Tnu00tu-gkNaV-EOW8FVl5geR0A</string>
+    <string name="google_storage_bucket" translatable="false">appfinancas-1e761.firebasestorage.app</string>
+    <string name="project_id" translatable="false">appfinancas-1e761</string>
+</resources>

@@ -97,9 +97,14 @@ public class AdicionarGastoActivity extends AppCompatActivity {
         spFormaPagamento.setAdapter(adapter);
         spFormaPagamento.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
-            public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
+            public void onItemSelected(AdapterView parent, View view, int position, long id) {
                 boolean pagamentoCredito = "Crédito".equals(FORMAS_PAGAMENTO[position]);
-                containerParcelas.setVisibility(pagamentoCredito ? View.VISIBLE : View.GONE);
+
+                if (pagamentoCredito) {
+                    containerParcelas.setVisibility(View.VISIBLE);
+                } else {
+                    containerParcelas.setVisibility(View.GONE);
+                }
 
                 if (!pagamentoCredito) {
                     edtParcelas.setText("");
@@ -107,7 +112,7 @@ public class AdicionarGastoActivity extends AppCompatActivity {
             }
 
             @Override
-            public void onNothingSelected(AdapterView<?> parent) {
+            public void onNothingSelected(AdapterView parent) {
                 containerParcelas.setVisibility(View.GONE);
             }
         });

@@ -117,7 +117,11 @@ public class GastosCategoriaActivity extends AppCompatActivity {
                     gastos.sort(Comparator.comparing(
                             documento -> {
                                 Date data = documento.getDate("data");
-                                return data != null ? data : new Date(0);
+                                if (data != null) {
+                                    return data;
+                                }
+
+                                return new Date(0);
                             },
                             Comparator.reverseOrder()
                     ));
@@ -152,10 +156,30 @@ public class GastosCategoriaActivity extends AppCompatActivity {
             String formaPagamento = gasto.getString("formaPagamento");
             Long parcelas = gasto.getLong("parcelas");
 
-            tvNomeGasto.setText(descricao != null ? descricao : "Gasto");
-            tvValorGasto.setText(formatarMoeda(valor != null ? valor : 0));
-            tvDataGasto.setText("Data: " + (data != null ? formatoData.format(data) : "-"));
-            tvFormaPagamento.setText("Pagamento: " + (formaPagamento != null ? formaPagamento : "-"));
+            String descricaoFinal = "Gasto";
+            if (descricao != null) {
+                descricaoFinal = descricao;
+            }
+
+            double valorFinal = 0;
+            if (valor != null) {
+                valorFinal = valor;
+            }
+
+            String dataFinal = "-";
+            if (data != null) {
+                dataFinal = formatoData.format(data);
+            }
+
+            String formaPagamentoFinal = "-";
+            if (formaPagamento != null) {
+                formaPagamentoFinal = formaPagamento;
+            }
+
+            tvNomeGasto.setText(descricaoFinal);
+            tvValorGasto.setText(formatarMoeda(valorFinal));
+            tvDataGasto.setText("Data: " + dataFinal);
+            tvFormaPagamento.setText("Pagamento: " + formaPagamentoFinal);
 
             if (parcelas != null && parcelas > 1) {
                 tvParcelas.setVisibility(View.VISIBLE);
@@ -179,9 +203,14 @@ public class GastosCategoriaActivity extends AppCompatActivity {
 
     private void mostrarOpcoesGasto(DocumentSnapshot gasto) {
         String descricao = gasto.getString("descricao");
+        String titulo = "Gasto";
+
+        if (descricao != null) {
+            titulo = descricao;
+        }
 
         new AlertDialog.Builder(this)
-                .setTitle(descricao != null ? descricao : "Gasto")
+                .setTitle(titulo)
                 .setItems(new String[]{"Deletar gasto"}, (dialog, which) -> deletarGasto(gasto))
                 .show();
     }

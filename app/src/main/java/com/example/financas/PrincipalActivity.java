@@ -129,7 +129,11 @@ public class PrincipalActivity extends AppCompatActivity {
                     }
 
                     Double salario = snapshot.getDouble("valor");
-                    salarioMesAtual = salario != null ? salario : 0;
+                    if (salario != null) {
+                        salarioMesAtual = salario;
+                    } else {
+                        salarioMesAtual = 0;
+                    }
                     atualizarTelaComSalario();
                 });
     }
@@ -205,16 +209,51 @@ public class PrincipalActivity extends AppCompatActivity {
         Long ano = documento.getLong("ano");
         String mesAno = documento.getString("mesAno");
 
+        String descricaoFinal = "Gasto";
+        if (descricao != null) {
+            descricaoFinal = descricao;
+        }
+
+        String categoriaFinal = "Outros";
+        if (categoria != null) {
+            categoriaFinal = categoria;
+        }
+
+        String formaPagamentoFinal = "";
+        if (formaPagamento != null) {
+            formaPagamentoFinal = formaPagamento;
+        }
+
+        int parcelasFinal = 1;
+        if (parcelas != null) {
+            parcelasFinal = parcelas.intValue();
+        }
+
+        int mesFinal = obterMesAtual();
+        if (mes != null) {
+            mesFinal = mes.intValue();
+        }
+
+        int anoFinal = obterAnoAtual();
+        if (ano != null) {
+            anoFinal = ano.intValue();
+        }
+
+        String mesAnoFinal = obterMesAnoAtual();
+        if (mesAno != null) {
+            mesAnoFinal = mesAno;
+        }
+
         return new Gasto(
-                descricao != null ? descricao : "Gasto",
+                descricaoFinal,
                 valor,
-                categoria != null ? categoria : "Outros",
-                formaPagamento != null ? formaPagamento : "",
-                parcelas != null ? parcelas.intValue() : 1,
+                categoriaFinal,
+                formaPagamentoFinal,
+                parcelasFinal,
                 data,
-                mes != null ? mes.intValue() : obterMesAtual(),
-                ano != null ? ano.intValue() : obterAnoAtual(),
-                mesAno != null ? mesAno : obterMesAnoAtual()
+                mesFinal,
+                anoFinal,
+                mesAnoFinal
         );
     }
 
@@ -247,7 +286,11 @@ public class PrincipalActivity extends AppCompatActivity {
     }
 
     private void somarCategoria(Map<String, Double> totaisPorCategoria, String categoria, double valor) {
-        String categoriaFinal = totaisPorCategoria.containsKey(categoria) ? categoria : "Outros";
+        String categoriaFinal = "Outros";
+        if (totaisPorCategoria.containsKey(categoria)) {
+            categoriaFinal = categoria;
+        }
+
         Double totalAtual = totaisPorCategoria.get(categoriaFinal);
         totaisPorCategoria.put(categoriaFinal, totalAtual + valor);
     }
@@ -316,9 +359,13 @@ public class PrincipalActivity extends AppCompatActivity {
     private void atualizarSaldoDisponivel() {
         double saldoDisponivel = salarioMesAtual - totalGastosMesAtual;
         tvSalarioMes.setText("Disponivel: " + formatarMoeda(saldoDisponivel));
-        tvSalarioMes.setTextColor(saldoDisponivel < 0
-                ? Color.parseColor("#EF4444")
-                : Color.parseColor("#111827"));
+
+        int corSaldo = Color.parseColor("#111827");
+        if (saldoDisponivel < 0) {
+            corSaldo = Color.parseColor("#EF4444");
+        }
+
+        tvSalarioMes.setTextColor(corSaldo);
         salvarResumoMensal(saldoDisponivel);
     }
 
@@ -369,19 +416,29 @@ public class PrincipalActivity extends AppCompatActivity {
     }
 
     private void atualizarCorComparacao(double diferenca) {
-        int cor = diferenca <= 0 ? Color.parseColor("#10B981") : Color.parseColor("#EF4444");
+        int cor = Color.parseColor("#EF4444");
+        if (diferenca <= 0) {
+            cor = Color.parseColor("#10B981");
+        }
+
         tvDiferenca.setTextColor(cor);
     }
 
     private void atualizarCorPercentualSalario(double totalMesAtual) {
-        int cor = salarioMesAtual > 0 && totalMesAtual > salarioMesAtual
-                ? Color.parseColor("#EF4444")
-                : Color.parseColor("#10B981");
+        int cor = Color.parseColor("#10B981");
+        if (salarioMesAtual > 0 && totalMesAtual > salarioMesAtual) {
+            cor = Color.parseColor("#EF4444");
+        }
+
         tvPercentual.setTextColor(cor);
     }
 
     private int calcularPercentualGasto(double valorGasto) {
-        return salarioMesAtual > 0 ? (int) Math.round((valorGasto / salarioMesAtual) * 100) : 0;
+        if (salarioMesAtual <= 0) {
+            return 0;
+        }
+
+        return (int) Math.round((valorGasto / salarioMesAtual) * 100);
     }
 
     private void atualizarCategorias(Map<String, Double> totaisPorCategoria) {
@@ -401,7 +458,11 @@ public class PrincipalActivity extends AppCompatActivity {
         ImageView ivIconeCategoria = item.findViewById(R.id.ivIconeCategoria);
         View progressFill = item.findViewById(R.id.progressFill);
 
-        double valorSeguro = valor != null ? valor : 0;
+        double valorSeguro = 0;
+        if (valor != null) {
+            valorSeguro = valor;
+        }
+
         int percentual = calcularPercentualGasto(valorSeguro);
 
         tvNomeCategoria.setText(nome);
